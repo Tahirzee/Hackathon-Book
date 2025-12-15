@@ -88,6 +88,7 @@ Examples of foundational tasks (adjust based on your project):
 
 ### Implementation for User Story 2
 
+<<<<<<< Updated upstream
 - [x] T023 [P] [US2] Create digital-twins-hri-unity.md file with basic structure
 - [x] T024 [US2] Add "Introduction to Unity for digital twins" section to docs/module-2-digital-twin-simulation/digital-twins-hri-unity.md
 - [x] T025 [US2] Add "Creating high-fidelity 3D models" section to docs/module-2-digital-twin-simulation/digital-twins-hri-unity.md
@@ -98,6 +99,18 @@ Examples of foundational tasks (adjust based on your project):
 - [x] T030 [US2] Ensure all Unity examples follow official best practices in docs/module-2-digital-twin-simulation/digital-twins-hri-unity.md
 - [x] T031 [US2] Add practical examples and code snippets for Unity in docs/module-2-digital-twin-simulation/digital-twins-hri-unity.md
 - [x] T032 [US2] Register digital-twins-hri-unity.md in sidebar navigation
+=======
+- [ ] T023 [P] [US2] Create digital-twins-hri-unity.md file with basic structure
+- [ ] T024 [US2] Add "Introduction to Unity for digital twins" section to docs/module-2-digital-twin-simulation/digital-twins-hri-unity.md
+- [ ] T025 [US2] Add "Creating high-fidelity 3D models" section to docs/module-2-digital-twin-simulation/digital-twins-hri-unity.md
+- [ ] T026 [US2] Add "Human-Robot Interaction (HRI) concepts" section to docs/module-2-digital-twin-simulation/digital-twins-hri-unity.md
+- [ ] T027 [US2] Add "Unity-based digital twin implementation" section to docs/module-2-digital-twin-simulation/digital-twins-hri-unity.md
+- [ ] T028 [US2] Include learning objectives for creating high-fidelity digital twins in docs/module-2-digital-twin-simulation/digital-twins-hri-unity.md
+- [ ] T029 [US2] Add hands-on exercises for Unity digital twin creation in docs/module-2-digital-twin-simulation/digital-twins-hri-unity.md
+- [ ] T030 [US2] Ensure all Unity examples follow official best practices in docs/module-2-digital-twin-simulation/digital-twins-hri-unity.md
+- [ ] T031 [US2] Add practical examples and code snippets for Unity in docs/module-2-digital-twin-simulation/digital-twins-hri-unity.md
+- [ ] T032 [US2] Register digital-twins-hri-unity.md in sidebar navigation
+>>>>>>> Stashed changes
 
 **Checkpoint**: At this point, User Stories 1 AND 2 should both work independently
 
@@ -115,6 +128,7 @@ Examples of foundational tasks (adjust based on your project):
 
 ### Implementation for User Story 3
 
+<<<<<<< Updated upstream
 - [x] T035 [P] [US3] Create sensor-simulation-validation.md file with basic structure
 - [x] T036 [US3] Add "LiDAR simulation concepts" section to docs/module-2-digital-twin-simulation/sensor-simulation-validation.md
 - [x] T037 [US3] Add "Depth camera simulation" section to docs/module-2-digital-twin-simulation/sensor-simulation-validation.md
@@ -126,6 +140,19 @@ Examples of foundational tasks (adjust based on your project):
 - [x] T043 [US3] Include validation processes documentation in docs/module-2-digital-twin-simulation/sensor-simulation-validation.md
 - [x] T044 [US3] Add practical examples and code snippets for sensors in docs/module-2-digital-twin-simulation/sensor-simulation-validation.md
 - [x] T045 [US3] Register sensor-simulation-validation.md in sidebar navigation
+=======
+- [ ] T035 [P] [US3] Create sensor-simulation-validation.md file with basic structure
+- [ ] T036 [US3] Add "LiDAR simulation concepts" section to docs/module-2-digital-twin-simulation/sensor-simulation-validation.md
+- [ ] T037 [US3] Add "Depth camera simulation" section to docs/module-2-digital-twin-simulation/sensor-simulation-validation.md
+- [ ] T038 [US3] Add "IMU simulation" section to docs/module-2-digital-twin-simulation/sensor-simulation-validation.md
+- [ ] T039 [US3] Add "Validation against real-world behavior" section to docs/module-2-digital-twin-simulation/sensor-simulation-validation.md
+- [ ] T040 [US3] Include learning objectives for simulating various sensor types in docs/module-2-digital-twin-simulation/sensor-simulation-validation.md
+- [ ] T041 [US3] Add hands-on exercises for sensor simulation in docs/module-2-digital-twin-simulation/sensor-simulation-validation.md
+- [ ] T042 [US3] Ensure sensor simulation examples match real-world behavior in docs/module-2-digital-twin-simulation/sensor-simulation-validation.md
+- [ ] T043 [US3] Include validation processes documentation in docs/module-2-digital-twin-simulation/sensor-simulation-validation.md
+- [ ] T044 [US3] Add practical examples and code snippets for sensors in docs/module-2-digital-twin-simulation/sensor-simulation-validation.md
+- [ ] T045 [US3] Register sensor-simulation-validation.md in sidebar navigation
+>>>>>>> Stashed changes
 
 **Checkpoint**: All user stories should now be independently functional
 
