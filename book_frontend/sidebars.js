@@ -27,6 +27,15 @@ const sidebars = {
         'module-1-ros2-nervous-system/robot-structure-urdf'
       ],
     },
+    {
+      type: 'category',
+      label: 'Module 2: The Digital Twin (Gazebo & Unity)',
+      items: [
+        'module-2-digital-twin-simulation/physics-simulation-gazebo',
+        'module-2-digital-twin-simulation/digital-twins-hri-unity',
+        'module-2-digital-twin-simulation/sensor-simulation-validation'
+      ],
+    },
   ],
 
   // But you can create a sidebar manually
