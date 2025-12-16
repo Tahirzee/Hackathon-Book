@@ -36,6 +36,15 @@ const sidebars = {
         'module-2-digital-twin-simulation/sensor-simulation-validation'
       ],
     },
+    {
+      type: 'category',
+      label: 'Module 3: The AI-Robot Brain (NVIDIA Isaac™)',
+      items: [
+        'module-3-isaac-ai-brain/introduction-to-isaac-sim',
+        'module-3-isaac-ai-brain/isaac-ros-vslam-navigation',
+        'module-3-isaac-ai-brain/nav2-humanoid-path-planning'
+      ],
+    },
   ],
 
   // But you can create a sidebar manually
