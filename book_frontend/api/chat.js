@@ -18,28 +18,47 @@ const client = new OpenAI({
   apiKey: process.env.OPENAI_API_KEY,
 });
 
-// Load documentation content for RAG
+// Load documentation content for RAG (walk the docs folder)
 let documentationContent = '';
 
 function loadDocumentation() {
   try {
-    const docsPath = path.join(__dirname, '../../docs');
-    const files = readdirSync(docsPath, { recursive: true });
-    
-    let content = '';
-    files.forEach((file) => {
-      if (file.endsWith('.md') || file.endsWith('.mdx')) {
-        try {
-          const filePath = path.join(docsPath, file);
-          const fileContent = readFileSync(filePath, 'utf-8');
-          content += `\n\n[${file}]\n${fileContent}`;
-        } catch (err) {
-          console.error(`Error reading ${file}:`, err.message);
+    // API file is in book_frontend/api; docs live at book_frontend/docs
+    const docsPath = path.join(__dirname, '..', 'docs');
+
+    const walk = (dir) => {
+      let results = [];
+      try {
+        const entries = readdirSync(dir, { withFileTypes: true });
+        for (const entry of entries) {
+          const full = path.join(dir, entry.name);
+          if (entry.isDirectory()) {
+            results = results.concat(walk(full));
+          } else if (entry.isFile() && (entry.name.endsWith('.md') || entry.name.endsWith('.mdx'))) {
+            results.push(full);
+          }
         }
+      } catch (err) {
+        // If reading fails, return empty list
+        console.error('Error walking docs dir:', err.message);
       }
-    });
-    
-    return content.substring(0, 8000); // Limit context size
+      return results;
+    };
+
+    const files = walk(docsPath);
+    let content = '';
+    for (const filePath of files) {
+      try {
+        const fileContent = readFileSync(filePath, 'utf-8');
+        const rel = path.relative(docsPath, filePath);
+        content += `\n\n[${rel}]\n${fileContent}`;
+      } catch (err) {
+        console.error(`Error reading ${filePath}:`, err.message);
+      }
+      if (content.length > 8000) break; // early limit
+    }
+
+    return content.substring(0, 8000);
   } catch (err) {
     console.error('Error loading documentation:', err.message);
     return 'Documentation not available.';
