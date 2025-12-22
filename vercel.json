@@ -1,0 +1,12 @@
+{
+  "builds": [
+    {
+      "src": "book_frontend/package.json",
+      "use": "@vercel/static-build",
+      "config": {
+        "distDir": "book_frontend/build"
+      }
+    }
+  ],
+  "cleanUrls": true
+}
