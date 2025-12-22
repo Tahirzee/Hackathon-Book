@@ -1,0 +1,110 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "path": "/docs",
+      "versions": [
+        {
+          "name": "current",
+          "label": "Next",
+          "isLast": true,
+          "path": "/docs",
+          "mainDocId": "intro",
+          "docs": [
+            {
+              "id": "intro",
+              "path": "/docs/intro",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module-1-ros2-nervous-system/communication-model",
+              "path": "/docs/module-1-ros2-nervous-system/communication-model",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module-1-ros2-nervous-system/introduction-to-ros2",
+              "path": "/docs/module-1-ros2-nervous-system/introduction-to-ros2",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module-1-ros2-nervous-system/robot-structure-urdf",
+              "path": "/docs/module-1-ros2-nervous-system/robot-structure-urdf",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module-2-digital-twin-simulation/digital-twins-hri-unity",
+              "path": "/docs/module-2-digital-twin-simulation/digital-twins-hri-unity",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module-2-digital-twin-simulation/physics-simulation-gazebo",
+              "path": "/docs/module-2-digital-twin-simulation/physics-simulation-gazebo",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module-2-digital-twin-simulation/sensor-simulation-validation",
+              "path": "/docs/module-2-digital-twin-simulation/sensor-simulation-validation",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module-3-isaac-ai-brain/introduction-to-isaac-sim",
+              "path": "/docs/module-3-isaac-ai-brain/introduction-to-isaac-sim",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module-3-isaac-ai-brain/isaac-ros-vslam-navigation",
+              "path": "/docs/module-3-isaac-ai-brain/isaac-ros-vslam-navigation",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module-3-isaac-ai-brain/nav2-humanoid-path-planning",
+              "path": "/docs/module-3-isaac-ai-brain/nav2-humanoid-path-planning",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "tutorial-basics/congratulations",
+              "path": "/docs/tutorial-basics/congratulations"
+            },
+            {
+              "id": "tutorial-basics/create-a-blog-post",
+              "path": "/docs/tutorial-basics/create-a-blog-post"
+            },
+            {
+              "id": "tutorial-basics/create-a-document",
+              "path": "/docs/tutorial-basics/create-a-document"
+            },
+            {
+              "id": "tutorial-basics/create-a-page",
+              "path": "/docs/tutorial-basics/create-a-page"
+            },
+            {
+              "id": "tutorial-basics/deploy-your-site",
+              "path": "/docs/tutorial-basics/deploy-your-site"
+            },
+            {
+              "id": "tutorial-basics/markdown-features",
+              "path": "/docs/tutorial-basics/markdown-features"
+            },
+            {
+              "id": "tutorial-extras/manage-docs-versions",
+              "path": "/docs/tutorial-extras/manage-docs-versions"
+            },
+            {
+              "id": "tutorial-extras/translate-your-site",
+              "path": "/docs/tutorial-extras/translate-your-site"
+            }
+          ],
+          "draftIds": [],
+          "sidebars": {
+            "tutorialSidebar": {
+              "link": {
+                "path": "/docs/intro",
+                "label": "intro"
+              }
+            }
+          }
+        }
+      ],
+      "breadcrumbs": true
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "intro",
+  "title": "Introduction to ROS 2 for Humanoid Robotics",
+  "description": "Welcome to the educational module on ROS 2 Nervous System for Humanoid Robots! This comprehensive guide is designed for AI students and developers entering the field of humanoid robotics.",
+  "source": "@site/docs/intro.md",
+  "sourceDirName": ".",
+  "slug": "/intro",
+  "permalink": "/docs/intro",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/intro.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1
+  },
+  "sidebar": "tutorialSidebar",
+  "next": {
+    "title": "Introduction to ROS 2 for Physical AI",
+    "permalink": "/docs/module-1-ros2-nervous-system/introduction-to-ros2"
+  }
+}

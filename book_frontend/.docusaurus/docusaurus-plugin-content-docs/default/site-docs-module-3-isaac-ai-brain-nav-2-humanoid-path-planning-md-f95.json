@@ -1,0 +1,23 @@
+{
+  "id": "module-3-isaac-ai-brain/nav2-humanoid-path-planning",
+  "title": "Nav2 for Humanoid Path Planning and Movement",
+  "description": "Overview",
+  "source": "@site/docs/module-3-isaac-ai-brain/nav2-humanoid-path-planning.md",
+  "sourceDirName": "module-3-isaac-ai-brain",
+  "slug": "/module-3-isaac-ai-brain/nav2-humanoid-path-planning",
+  "permalink": "/docs/module-3-isaac-ai-brain/nav2-humanoid-path-planning",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module-3-isaac-ai-brain/nav2-humanoid-path-planning.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Nav2 for Humanoid Path Planning and Movement",
+    "sidebar_label": "Nav2 Humanoid Path Planning"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Isaac ROS Perception & Navigation",
+    "permalink": "/docs/module-3-isaac-ai-brain/isaac-ros-vslam-navigation"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "module-3-isaac-ai-brain/isaac-ros-vslam-navigation",
+  "title": "Isaac ROS for VSLAM and Navigation",
+  "description": "Overview",
+  "source": "@site/docs/module-3-isaac-ai-brain/isaac-ros-vslam-navigation.md",
+  "sourceDirName": "module-3-isaac-ai-brain",
+  "slug": "/module-3-isaac-ai-brain/isaac-ros-vslam-navigation",
+  "permalink": "/docs/module-3-isaac-ai-brain/isaac-ros-vslam-navigation",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module-3-isaac-ai-brain/isaac-ros-vslam-navigation.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Isaac ROS for VSLAM and Navigation",
+    "sidebar_label": "Isaac ROS Perception & Navigation"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Isaac Sim Fundamentals",
+    "permalink": "/docs/module-3-isaac-ai-brain/introduction-to-isaac-sim"
+  },
+  "next": {
+    "title": "Nav2 Humanoid Path Planning",
+    "permalink": "/docs/module-3-isaac-ai-brain/nav2-humanoid-path-planning"
+  }
+}

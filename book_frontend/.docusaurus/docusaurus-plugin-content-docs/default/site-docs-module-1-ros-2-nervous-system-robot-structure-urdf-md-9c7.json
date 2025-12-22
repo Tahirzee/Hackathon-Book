@@ -1,0 +1,27 @@
+{
+  "id": "module-1-ros2-nervous-system/robot-structure-urdf",
+  "title": "Robot Structure with URDF",
+  "description": "Understanding URDF (Unified Robot Description Format)",
+  "source": "@site/docs/module-1-ros2-nervous-system/robot-structure-urdf.md",
+  "sourceDirName": "module-1-ros2-nervous-system",
+  "slug": "/module-1-ros2-nervous-system/robot-structure-urdf",
+  "permalink": "/docs/module-1-ros2-nervous-system/robot-structure-urdf",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module-1-ros2-nervous-system/robot-structure-urdf.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "ROS 2 Communication Model",
+    "permalink": "/docs/module-1-ros2-nervous-system/communication-model"
+  },
+  "next": {
+    "title": "Physics Simulation with Gazebo",
+    "permalink": "/docs/module-2-digital-twin-simulation/physics-simulation-gazebo"
+  }
+}

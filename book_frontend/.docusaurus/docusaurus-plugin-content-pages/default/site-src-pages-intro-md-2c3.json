@@ -1,0 +1,11 @@
+{
+  "type": "mdx",
+  "permalink": "/intro",
+  "source": "@site/src/pages/intro.md",
+  "title": "Introduction to ROS 2 for Humanoid Robotics",
+  "description": "Welcome to the educational module on ROS 2 Nervous System for Humanoid Robots! This comprehensive guide is designed for AI students and developers entering the field of humanoid robotics.",
+  "frontMatter": {
+    "sidebar_position": 1
+  },
+  "unlisted": false
+}
